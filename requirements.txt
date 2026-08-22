@@ -1,0 +1,28 @@
+torch>=2.1
+transformers>=4.57          # needs VoxtralForConditionalGeneration and
+                            # AudioFlamingo3ForConditionalGeneration
+numpy
+pandas
+datasets
+huggingface_hub
+tqdm
+python-dotenv
+ 
+librosa
+soundfile
+TTS>=0.22.0                 # Coqui XTTS-v2 synthesis (audio_xtts.py)
+openai-whisper              # asr_transcribe_mgsm.py: `import whisper`
+jiwer                       # WER / CER
+ 
+openai>=1.0                 # code-switching, pseudo-words, GPT-4.1 judge
+google-genai                # `from google.genai import ...`
+ 
+matplotlib
+seaborn
+ 
+qwen-omni-utils             # `from qwen_omni_utils import process_mm_info`
+ 
+# SALMoNN: clone https://github.com/bytedance/SALMONN and set SALMONN_REPO,
+#          SALMONN_CKPT, SALMONN_BEATS_PATH, SALMONN_WHISPER_PATH.
+#          `from model import SALMONN` resolves against that checkout.
+
